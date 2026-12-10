@@ -18,7 +18,7 @@
 
 ## Sobre mim
 
-Olá! Sou estudante de Análise e Desenvolvimento de Sistemas, interessado em desenvolvimento de software, Backend e Engenharia de Inteligência Artificial.
+Sou estudante de Análise e Desenvolvimento de Sistemas, interessado em desenvolvimento de software, Backend e Engenharia de Inteligência Artificial.
 
 Atualmente, estou aprimorando meus conhecimentos em Python, bancos de dados e desenvolvimento de APIs, enquanto exploro conceitos e tecnologias relacionados à Engenharia de IA.
 
