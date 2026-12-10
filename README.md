@@ -1,9 +1,8 @@
-
-<h1 align="center">Enzo Gianni</h1>
+# Enzo Gianni
 
 <p align="center">
-  <strong>Estudante de ADS | Python Developer</strong><br/>
-  Python | MySQL | FastAPI
+  <strong>ADS Student | Backend & AI Engineering</strong><br/>
+  Python | MySQL | FastAPI | Artificial Intelligence
 </p>
 
 <p align="center">
@@ -19,9 +18,11 @@
 
 ## Sobre mim
 
-Sou estudante de Análise e Desenvolvimento de Sistemas, interessado em desenvolvimento de software, tecnologias backend e.
+Olá! Sou estudante de Análise e Desenvolvimento de Sistemas, interessado em desenvolvimento de software, Backend e Engenharia de Inteligência Artificial.
 
-Atualmente, estou desenvolvendo minhas habilidades em Python, banco de dados e construção de APIs, buscando transformar conhecimentos teóricos em projetos práticos.
+Atualmente, estou aprimorando meus conhecimentos em Python, bancos de dados e desenvolvimento de APIs, enquanto exploro conceitos e tecnologias relacionados à Engenharia de IA.
+
+Busco transformar meus estudos em projetos práticos, desenvolver soluções e aprender continuamente novas tecnologias.
 
 ## Tecnologias
 
@@ -29,25 +30,32 @@ Atualmente, estou desenvolvendo minhas habilidades em Python, banco de dados e c
   <img src="https://skillicons.dev/icons?i=python,linux,mysql,git,github,fastapi" />
 </p>
 
-## Backend
+## Backend Development
 
 - Python
 - FastAPI
 - MySQL
 - APIs REST
 
-## AI Engineering 
-integração com APIs de LLMs, RAG, embeddings e agentes de IA (em aprendizado).
+## AI Engineering
+
+Atualmente estudando e explorando:
+
+- Integração com APIs de LLMs
+- Engenharia de Prompt
+- Retrieval-Augmented Generation (RAG)
+- Embeddings e busca semântica
+- Agentes de IA e ferramentas
 
 ## Ferramentas
 
-- Git
-- GitHub
+- Git e GitHub
 - Linux
 
 ## Objetivos
 
-- Aprimorar meus conhecimentos em Python e desenvolvimento backend.
-- Desenvolver projetos práticos para consolidar meus conhecimentos.
+- Aprimorar meus conhecimentos em Python e desenvolvimento Backend.
+- Desenvolver aplicações utilizando Inteligência Artificial.
+- Construir projetos práticos envolvendo LLMs e RAG.
 - Aprender novas tecnologias e boas práticas de desenvolvimento.
-- Contribuir para soluções que resolvam problemas reais.
+- Desenvolver soluções que resolvam problemas reais.
