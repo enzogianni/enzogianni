@@ -1,7 +1,7 @@
 <h1 align="center">Enzo Gianni </h1>
 
 <p align="center">
-  <strong>Software Developer</strong><br/>
+  <strong>Estudante de ADS | Desenvolvedor Python em formação</strong><br/>
   Python | MySql | FastApi 
 </p>
 
