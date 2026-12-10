@@ -1,16 +1,53 @@
-## Hi there 👋
+<h1 align="center">Enzo Gianni </h1>
 
-<!--
-**enzogianni/enzogianni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <strong>Software Developer</strong><br/>
+  Python | MySql | FastApi 
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="enzogianni77@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-informational?style=flat&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/enzogianni77/">
+    <img src="https://img.shields.io/badge/LinkedIn-Profile-blue?style=flat&logo=linkedin&logoColor=white" />
+  </a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</p>
+
+---
+
+## Resumo sobre mim
+
+Enzo Gianni | Software Devloper em evolução | Python 
+
+Desenvolvedor de software com foco em python com codigos simples e faceis.
+
+## Tecnologias
+
+<p align="center">
+  <img src="https://chatgpt.com/s/m_6b1b0bcdb8648191a9677928b78bfeb6" />
+</p>
+
+## Backend
+
+- Python 
+
+- FastApi
+
+- Banco de dados relacional --> MySql
+
+## Ferramentas
+- Git e GitHub
+
+
+## Objetivos
+
+- Ter uma base boa em Python para todas as aplicações em Backend
+
+- Ajudar em ambientes reais com seus sistemas
+
+- Desenvolver solucoes e automações para agilidade e melhorias em ambientes de trabalho
+
+
+
