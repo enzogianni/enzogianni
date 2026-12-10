@@ -26,7 +26,7 @@ Desenvolvedor de software com foco em python com codigos simples e faceis.
 ## Tecnologias
 
 <p align="center">
-  <img src="https://chatgpt.com/s/m_6b1b0bcdb8648191a9677928b78bfeb6" />
+  <img src="https://skillicons.dev/icons?i=python,linux,mysql,git,github,fastapi" />
 </p>
 
 ## Backend
