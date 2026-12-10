@@ -21,7 +21,7 @@
 
 Enzo Gianni | Software Devloper em evolução | Python 
 
-Desenvolvedor de software com foco em python com codigos simples e faceis.
+Desenvolvedor de software com foco em Python
 
 ## Tecnologias
 
